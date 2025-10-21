@@ -1,7 +1,7 @@
-"""MongoDB Handler for Telegram Data Store
+"""MongoDB Handler for Telerchive
 
 This module provides a clean interface for MongoDB CRUD operations
-specifically designed for storing Telegram message metadata.
+specifically designed for storing Telegram message metadata for Telerchive.
 """
 import logging
 from datetime import datetime, timezone

@@ -1,7 +1,7 @@
 """
-Telegram Bot CLI Tool
+Telerchive CLI Tool
 
-Simple command-line interface for the bot
+Simple command-line interface for Telerchive (Telegram archival tool)
 
 ⚠️ EDUCATIONAL PURPOSE ONLY ⚠️
 This software is for learning and educational purposes only.
@@ -17,6 +17,22 @@ from src.mongodb_handler import MongoDBHandler
 from src.telegram_bot import TelegramBot
 
 load_dotenv()
+
+# CLI branding
+PROJECT_NAME = 'Telerchive'
+VERSION = '0.1.0'
+TAGLINE = 'Telegram archival tool — store and retrieve messages & files'
+
+
+def print_banner():
+    """Print a compact professional banner for the CLI"""
+    banner = f"{PROJECT_NAME} v{VERSION} — {TAGLINE}"
+    sep = '─' * len(banner)
+    print()
+    print(sep)
+    print(banner)
+    print(sep)
+    print()
 
 
 async def send_message(bot, chat_id, text):
@@ -104,6 +120,8 @@ async def download_file(bot, file_id, output_path):
 
 
 async def main():
+    # Display CLI banner
+    print_banner()
     parser = argparse.ArgumentParser(
         description='Telegram Bot CLI - Send/Receive messages and files',
         formatter_class=argparse.RawDescriptionHelpFormatter,

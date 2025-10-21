@@ -1,6 +1,6 @@
-# Telegram Bot - Data Store
+# Telerchive
 
-Simple Telegram bot with MongoDB storage and CLI interface.
+Simple Telegram bot and archival tool with MongoDB storage and CLI interface. (Telerchive)
 
 ## ⚠️ IMPORTANT DISCLAIMER
 
@@ -243,9 +243,9 @@ Received messages contain:
 ## File Structure
 
 ```
-telegram-data-store/
+Telerchive/
 ├── LICENSE                  # MIT License with disclaimer
-├── README.md               # Complete documentation
+├── README.md                # Complete documentation
 ├── cli.py                   # CLI tool
 ├── main.py                  # Main entry point
 ├── src/
@@ -298,4 +298,4 @@ This project is intended for **educational purposes only**.
 
 ---
 
-**© 2025 - Educational Project - Use Responsibly**
+**© 2025 - Telerchive - Educational Project - Use Responsibly**

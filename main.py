@@ -1,6 +1,6 @@
-"""Telegram Bot Main Entry Point
+"""Telerchive - Main Entry Point
 
-Simple bot that sends messages automatically
+Simple archival bot that sends and retrieves Telegram messages and files.
 
 ⚠️ EDUCATIONAL PURPOSE ONLY ⚠️
 This software is for learning and educational purposes only.
